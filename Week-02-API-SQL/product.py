@@ -2,8 +2,8 @@ from pydantic import BaseModel
 from typing import Optional
 
 
-class product(BaseModel):
-    id: int
+class Product(BaseModel):
+    product_id: int
     name: str
     description: str
     price: float
